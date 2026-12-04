@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.8.1](https://gitlab.insee.fr/filiere-enquete/concevoir-traiter/applications/concevoir/questionnaire-enqueteur-ui/-/releases/3.8.1) - 2026-12-03
+
+### Fixed
+
+- dependencies: fix critical cves
+
 ## [3.8.0](https://gitlab.insee.fr/filiere-enquete/concevoir-traiter/applications/concevoir/questionnaire-enqueteur-ui/-/releases/3.8.0) - 2026-11-27
 
 ### Added
