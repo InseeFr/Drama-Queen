@@ -38,19 +38,19 @@ importers:
         version: 7.29.4(@emotion/react@11.14.0(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0))(@mui/material@5.18.0(@emotion/react@11.14.0(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mui/system@5.18.0(@emotion/react@11.14.0(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.0)(react@19.3.1))(@types/react@19.3.0)(date-fns@4.4.0)(dayjs@1.11.23)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/history':
         specifier: ^1.162.5
-        version: 1.162.5
+        version: 1.162.6
       '@tanstack/react-query':
         specifier: ^5.106.1
-        version: 5.106.1(@types/react@19.3.0)(react@19.3.1)
+        version: 5.108.10(@types/react@19.3.0)(react@19.3.1)
       '@tanstack/react-router':
         specifier: ^1.170.46
-        version: 1.170.46(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/memoizee':
         specifier: ^0.4.12
         version: 0.4.12
       axios:
         specifier: ^1.21.0
-        version: 1.21.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+        version: 1.23.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       date-fns:
         specifier: ^4.4.0
         version: 4.4.0
@@ -65,10 +65,10 @@ importers:
         version: 2.5.9
       i18next:
         specifier: ^26.7.1
-        version: 26.7.1(typescript@5.9.3)
+        version: 26.7.2(typescript@5.9.3)
       i18next-browser-languagedetector:
         specifier: ^8.3.0
-        version: 8.3.0
+        version: 8.3.2
       jwt-decode:
         specifier: ^4.0.0
         version: 4.0.0
@@ -83,13 +83,13 @@ importers:
         version: 19.3.1(react@19.3.1)
       react-hook-form:
         specifier: ^7.91.0
-        version: 7.91.0(@types/react@19.3.0)(react@19.3.1)
+        version: 7.94.0(@types/react@19.3.0)(react@19.3.1)
       react-hot-keys:
         specifier: ^3.0.0
-        version: 3.0.0(@babel/runtime@7.29.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 3.0.2(@babel/runtime@7.29.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-i18next:
         specifier: ^17.1.12
-        version: 17.1.12(i18next@26.7.1(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)
+        version: 17.1.13(i18next@26.7.2(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)
       redux-clean-architecture:
         specifier: ^4.3.2
         version: 4.3.2(evt@2.5.9)(react@19.3.1)
@@ -114,7 +114,7 @@ importers:
         version: 1.167.46(supports-color@7.2.0)
       '@tanstack/router-plugin':
         specifier: ^1.168.48
-        version: 1.168.48(@tanstack/react-router@1.170.46(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.27.7)(rolldown@1.2.5)(rollup@4.67.5)(supports-color@7.2.0)(vite@6.4.6(@types/node@24.19.2)(jiti@2.7.0)(lightningcss@1.33.0)(sass@1.107.1)(terser@5.49.1)(tsx@4.21.0)(yaml@2.9.1))
+        version: 1.168.48(@tanstack/react-router@1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.27.7)(rolldown@1.2.5)(rollup@4.67.5)(supports-color@7.2.0)(vite@6.4.6(@types/node@24.19.2)(jiti@2.7.0)(lightningcss@1.33.0)(sass@1.107.1)(terser@5.49.1)(tsx@4.21.0)(yaml@2.9.1))
       '@testing-library/dom':
         specifier: ^10.4.2
         version: 10.4.2
@@ -1819,11 +1819,15 @@ packages:
     resolution: {integrity: sha512-w1+YvwmTkwt5n8yUqEH3IWZ9DsmorCZW/EQ3KYHnqEgIkOZpH54NvW6/Epq3Dzb8H0ifIeYX8PExvrNLIH5FIA==}
     engines: {node: '>=20.19'}
 
-  '@tanstack/query-core@5.106.1':
-    resolution: {integrity: sha512-erYv/UACddcdgjOL2ixmFdK6tO/AVBeUcTCOtX2N51yZpDQ2U7KJ+xgB/bCNfsF3uoCDTqGHEEbDiFsIO9YUmQ==}
+  '@tanstack/history@1.162.6':
+    resolution: {integrity: sha512-2OhfbIrTd4op25wMunjAIqdBpTzcI5aBMy95x+5XdRJdtqKcP2/M/A0ODKmcfCz7GriNsOX24UYt2zK3qJY+0A==}
+    engines: {node: '>=20.19'}
 
-  '@tanstack/react-query@5.106.1':
-    resolution: {integrity: sha512-ORDvJG/DSfmlFL9lQ8GDkE0VjtQbLeRDY7BL8xjKkQFGLfjFGfNWNuteWgPqA2gPJgLLuWfQ7IX0FlsHCJriyg==}
+  '@tanstack/query-core@5.108.10':
+    resolution: {integrity: sha512-/zvNRtTcdAwooC1zwUYbKBGS+/hEb2cBDqYK7fNjVIa4MiNlURN6LL4Eagb3ZQexJoIGcgSq8j2rW4SyFMFGEg==}
+
+  '@tanstack/react-query@5.108.10':
+    resolution: {integrity: sha512-HkZpBMJxoi8ueAC2Zyz3QjcOIB6I0S6F2fkF07tH4M0SigD84rr+5VrIcavhfXgP9ihm67RE8WOiP53EpgzM6w==}
     peerDependencies:
       '@types/react': ^18 || ^19
       react: ^18 || ^19
@@ -1831,8 +1835,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@tanstack/react-router@1.170.46':
-    resolution: {integrity: sha512-ez1iNIhsPjGlaDHg3BXWs67EWVIYzB2tbopEHYDESdkO7owgkGb5de52+5Kv2v1fxdkggcNzo35bdk4arTVGQw==}
+  '@tanstack/react-router@1.172.1':
+    resolution: {integrity: sha512-cRY0gMcz/FgmlETzTMcQwG0UDRSo3Ujdct0mmFxYly3qJ7BVLXsLTd8NBEmO+SwfziS1qXcVKlMEIQShD9FpuA==}
     engines: {node: '>=20.19'}
     peerDependencies:
       react: '>=18.0.0 || >=19.0.0'
@@ -1851,6 +1855,10 @@ packages:
 
   '@tanstack/router-core@1.171.39':
     resolution: {integrity: sha512-qUhoJ0meuSUqGYQbHbcJYdASr06YtK+bulbj6vtrhKYFkLgkSsZ6tXmMyym7sFxiSJSPYgasgozrL01LyyR/6A==}
+    engines: {node: '>=20.19'}
+
+  '@tanstack/router-core@1.173.1':
+    resolution: {integrity: sha512-uJQOdhqgIXGNFr2Z3f6GrW4vOPIqjiPKokn8oHXN3rERsedCHUxUDUkKYC26T73yC6+ZN3MAgUgZBGvMIF0jng==}
     engines: {node: '>=20.19'}
 
   '@tanstack/router-generator@1.167.46':
@@ -2237,8 +2245,8 @@ packages:
     resolution: {integrity: sha512-wvUjBtSGN7+7SjNpq/9M2Tg350UZD3q62IFZLbRAR1bSMlCo1ZaeW+BJ+D090e4hIIZLBcTDWe4Mh4jvUDajzQ==}
     engines: {node: '>= 0.4'}
 
-  axios@1.21.0:
-    resolution: {integrity: sha512-YCzXMB53Q9PZBsh7yN7wtapit4WepwcHS2fP8QhGsBxSz5YtgYobV7GGlWlAJi+RxfU77GQTQi2DSLUma42EYA==}
+  axios@1.23.0:
+    resolution: {integrity: sha512-S/cGPf+AbgUwF3JU0/oGMEcYCKIcO7srHhHN+Y72g1cP/3pk/S0a7jF8plEXjc+d4QxmTshmK3m7tvSYnEYuCQ==}
 
   babel-dead-code-elimination@1.0.12:
     resolution: {integrity: sha512-GERT7L2TiYcYDtYk1IpD+ASAYXjKbLTDPhBtYj7X1NuRMDTMtAx9kyBenub1Ev41lo91OHCKdmP+egTDmfQ7Ig==}
@@ -2889,8 +2897,8 @@ packages:
   hoist-non-react-statics@3.3.2:
     resolution: {integrity: sha512-/gGivxi8JPKWNm/W0jSmzcMPpfpPLc3dY/6GxhX2hQ9iGj3aDfklV4ET7NjKpSinLpJ5vafa9iiGIEZg10SfBw==}
 
-  hotkeys-js@4.1.1:
-    resolution: {integrity: sha512-iAMCfVZB02XDH/dXB4EZBxD95fRDLkwU4nN8TdbCFl6/78cc7olYQmiGcYpXcjsf0DYvb9rJVjT6npoSqHX+wQ==}
+  hotkeys-js@4.1.5:
+    resolution: {integrity: sha512-YyvAQ7ebjpVgStu4yTM/63EjWKWkpGi1XDN5Kpp9JBFkS8T0oA+A5xVfl3qls4WkqI5W4saMwFZOzwoj23i4MQ==}
 
   html-encoding-sniffer@3.0.0:
     resolution: {integrity: sha512-oWv4T4yJ52iKrufjnyZPkrN0CH3QnrUqdB6In1g5Fe1mia8GmF36gnfNySxoZtxD5+NmYw1EElVXiBk93UeskA==}
@@ -2927,11 +2935,11 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  i18next-browser-languagedetector@8.3.0:
-    resolution: {integrity: sha512-t7FtF+VyQ+XSy+GI1O9TXWsMzP4U2u0m27yxJcCbG4LaAbTQa3CXFXgG3LvRivS+ZoYah8yPv5NhMl+Wg6I8Fg==}
+  i18next-browser-languagedetector@8.3.2:
+    resolution: {integrity: sha512-7doIITUG/Qo7ZPcZa8aRGkGP7XfnzFJGcoy7GbKVBjwt9kOyJX278+U5rRT2Gw5b3d2wvHh9UfiU+mWib6CINA==}
 
-  i18next@26.7.1:
-    resolution: {integrity: sha512-cX+3RRVczel/V2kCMTACckSGSpqgtWYEA6beXNYVms7dOQiHojdPYHD26lT4IKimNeoGWrLvtPgjftbRvmZJVw==}
+  i18next@26.7.2:
+    resolution: {integrity: sha512-RsOY3BeaCDdkk52NeJSFAXELQ2rQXBO/tOub6L8ue2ICPfR/FRDWDOfEDg4xMPd1SqO5goVYQ6i72qWEUB/PPw==}
     peerDependencies:
       typescript: ^5 || ^6 || ^7
     peerDependenciesMeta:
@@ -3671,10 +3679,6 @@ packages:
   property-information@7.2.0:
     resolution: {integrity: sha512-IAtzIB6sUiWaJYrX9smp3V46pBGbBeLFRGdh25kg1334VcBlD8HzhPeNIWQH9zhGmo2itIe25EHt9dQP7G5hmg==}
 
-  proxy-from-env@2.1.0:
-    resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
-    engines: {node: '>=10'}
-
   punycode@2.3.1:
     resolution: {integrity: sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg==}
     engines: {node: '>=6'}
@@ -3693,8 +3697,8 @@ packages:
     peerDependencies:
       react: '>=16.13.1'
 
-  react-hook-form@7.91.0:
-    resolution: {integrity: sha512-5BEBUnCBwa28AFXYTYmOaB/+CSpJ/+CWVASHEvIGUzFdHyUiPHeRhG7r5hOZ8nZi0yP7pbHdFNXO/p31EKTJFQ==}
+  react-hook-form@7.94.0:
+    resolution: {integrity: sha512-ebG11u+E3Lu652Gvm5aoX6UjUnbXttjXfdUWMPYnrw8qzEnYHvicgruSyX0ITOxhKABm6Mzaswbe568ZUzDvEA==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
       '@types/react': '*'
@@ -3703,15 +3707,15 @@ packages:
       '@types/react':
         optional: true
 
-  react-hot-keys@3.0.0:
-    resolution: {integrity: sha512-lcP0imYdnd8kLj9YE4TpgIoJp+wfJ+5WBoSZHryNCGzhavKmf5zf1rQsQ+z1tsbckc1x4dZNkaZLu2v3N+pShQ==}
+  react-hot-keys@3.0.2:
+    resolution: {integrity: sha512-eOBxw6NnKrOQmykYgK1BO18oN4JjDJ72n1e4/1sfhUnTVlUmFo7a6DkBhnpVJUnUd799jT23KTK0K9/yMNyqFA==}
     peerDependencies:
       '@babel/runtime': '>=7.10.0'
       react: '>=16.9.0'
       react-dom: '>=16.9.0'
 
-  react-i18next@17.1.12:
-    resolution: {integrity: sha512-Gf8riCKF/EmqQ8I1g0N5pJOLvJCkAXGAEkzOuRNHc/sBGL3dfE3WZ7+sDLrUo/kw/xdug3g48jo7M+s/SKf0HQ==}
+  react-i18next@17.1.13:
+    resolution: {integrity: sha512-ZxhOSlyKSKPtbUNPLwYMmE3w3bhoc0jaZJZ6bc7wGOT6cLbrbs//6m01HxCLtFdSjHvFpwFwoPhxxzIlHSs9cw==}
     peerDependencies:
       i18next: '>= 26.2.0'
       react: '>= 16.8.0'
@@ -3914,8 +3918,18 @@ packages:
     peerDependencies:
       seroval: ^1.0
 
+  seroval-plugins@1.9.2:
+    resolution: {integrity: sha512-om5I0C5EGnCLYNjUbuP52vQjjP+3HPoeaw8WB2U6lmdbAY9SW9g7DyZVEzdJr60yzImfDSdEVwmE/cfB5G9S5w==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      seroval: ^1.8.0
+
   seroval@1.7.7:
     resolution: {integrity: sha512-9OdYsqMLV5RSUNNtkgr6DT2bS/ncba6AqUJx8H7epNJNa0cKNWhQtF5GLRjkF/KuAdvAuRRitWrq86K/v1S/kg==}
+    engines: {node: '>=20'}
+
+  seroval@1.9.9:
+    resolution: {integrity: sha512-C1fhNOb6VQXButnD/W9EXi4JhCzBBgHqL+oYObvdF2FGjsmIkJDBO5TNn3E60qlOcUCtuByi+ioG3ph9Iy1E9w==}
     engines: {node: '>=20'}
 
   set-function-length@1.2.2:
@@ -6063,21 +6077,22 @@ snapshots:
 
   '@tanstack/history@1.162.5': {}
 
-  '@tanstack/query-core@5.106.1': {}
+  '@tanstack/history@1.162.6': {}
 
-  '@tanstack/react-query@5.106.1(@types/react@19.3.0)(react@19.3.1)':
+  '@tanstack/query-core@5.108.10': {}
+
+  '@tanstack/react-query@5.108.10(@types/react@19.3.0)(react@19.3.1)':
     dependencies:
-      '@tanstack/query-core': 5.106.1
+      '@tanstack/query-core': 5.108.10
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.0
 
-  '@tanstack/react-router@1.170.46(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@tanstack/react-router@1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@tanstack/history': 1.162.5
+      '@tanstack/history': 1.162.6
       '@tanstack/react-store': 0.11.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@tanstack/router-core': 1.171.39
-      isbot: 5.2.2
+      '@tanstack/router-core': 1.173.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
@@ -6103,6 +6118,14 @@ snapshots:
       seroval: 1.7.7
       seroval-plugins: 1.7.7(seroval@1.7.7)
 
+  '@tanstack/router-core@1.173.1':
+    dependencies:
+      '@tanstack/history': 1.162.6
+      cookie-es: 3.1.1
+      isbot: 5.2.2
+      seroval: 1.9.9
+      seroval-plugins: 1.9.2(seroval@1.9.9)
+
   '@tanstack/router-generator@1.167.46(supports-color@7.2.0)':
     dependencies:
       '@babel/types': 7.29.11
@@ -6116,7 +6139,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@tanstack/router-plugin@1.168.48(@tanstack/react-router@1.170.46(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.27.7)(rolldown@1.2.5)(rollup@4.67.5)(supports-color@7.2.0)(vite@6.4.6(@types/node@24.19.2)(jiti@2.7.0)(lightningcss@1.33.0)(sass@1.107.1)(terser@5.49.1)(tsx@4.21.0)(yaml@2.9.1))':
+  '@tanstack/router-plugin@1.168.48(@tanstack/react-router@1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.27.7)(rolldown@1.2.5)(rollup@4.67.5)(supports-color@7.2.0)(vite@6.4.6(@types/node@24.19.2)(jiti@2.7.0)(lightningcss@1.33.0)(sass@1.107.1)(terser@5.49.1)(tsx@4.21.0)(yaml@2.9.1))':
     dependencies:
       '@babel/core': 7.29.13(supports-color@7.2.0)
       '@babel/template': 7.29.7
@@ -6128,7 +6151,7 @@ snapshots:
       unplugin: 3.7.0(esbuild@0.27.7)(rolldown@1.2.5)(rollup@4.67.5)(vite@6.4.6(@types/node@24.19.2)(jiti@2.7.0)(lightningcss@1.33.0)(sass@1.107.1)(terser@5.49.1)(tsx@4.21.0)(yaml@2.9.1))
       zod: 4.6.7
     optionalDependencies:
-      '@tanstack/react-router': 1.170.46(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@tanstack/react-router': 1.172.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       vite: 6.4.6(@types/node@24.19.2)(jiti@2.7.0)(lightningcss@1.33.0)(sass@1.107.1)(terser@5.49.1)(tsx@4.21.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@farmfe/core'
@@ -6554,12 +6577,11 @@ snapshots:
     dependencies:
       possible-typed-array-names: 1.1.0
 
-  axios@1.21.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0):
+  axios@1.23.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0):
     dependencies:
       follow-redirects: 1.16.2(debug@4.4.3(supports-color@7.2.0))
       form-data: 4.0.6
       https-proxy-agent: 5.0.1(supports-color@7.2.0)
-      proxy-from-env: 2.1.0
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -7341,7 +7363,7 @@ snapshots:
     dependencies:
       react-is: 16.13.1
 
-  hotkeys-js@4.1.1: {}
+  hotkeys-js@4.1.5: {}
 
   html-encoding-sniffer@3.0.0:
     dependencies:
@@ -7395,11 +7417,11 @@ snapshots:
 
   husky@9.1.7: {}
 
-  i18next-browser-languagedetector@8.3.0:
+  i18next-browser-languagedetector@8.3.2:
     dependencies:
       '@babel/runtime': 7.29.13
 
-  i18next@26.7.1(typescript@5.9.3):
+  i18next@26.7.2(typescript@5.9.3):
     optionalDependencies:
       typescript: 5.9.3
 
@@ -8218,8 +8240,6 @@ snapshots:
 
   property-information@7.2.0: {}
 
-  proxy-from-env@2.1.0: {}
-
   punycode@2.3.1: {}
 
   qs@6.17.1:
@@ -8237,24 +8257,24 @@ snapshots:
       '@babel/runtime': 7.29.13
       react: 19.3.1
 
-  react-hook-form@7.91.0(@types/react@19.3.0)(react@19.3.1):
+  react-hook-form@7.94.0(@types/react@19.3.0)(react@19.3.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.0
 
-  react-hot-keys@3.0.0(@babel/runtime@7.29.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-hot-keys@3.0.2(@babel/runtime@7.29.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@babel/runtime': 7.29.13
-      hotkeys-js: 4.1.1
+      hotkeys-js: 4.1.5
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  react-i18next@17.1.12(i18next@26.7.1(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3):
+  react-i18next@17.1.13(i18next@26.7.2(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3):
     dependencies:
       '@babel/runtime': 7.29.13
       html-parse-stringify: 4.0.1
-      i18next: 26.7.1(typescript@5.9.3)
+      i18next: 26.7.2(typescript@5.9.3)
       react: 19.3.1
       use-sync-external-store: 1.7.0(react@19.3.1)
     optionalDependencies:
@@ -8532,7 +8552,13 @@ snapshots:
     dependencies:
       seroval: 1.7.7
 
+  seroval-plugins@1.9.2(seroval@1.9.9):
+    dependencies:
+      seroval: 1.9.9
+
   seroval@1.7.7: {}
+
+  seroval@1.9.9: {}
 
   set-function-length@1.2.2:
     dependencies:
